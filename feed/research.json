@@ -1,78 +1,98 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T19:00:48.336Z",
-  "publicationsFetchedAt": "2026-12-07T19:00:48.336Z",
-  "trialsFetchedAt": "2026-12-07T19:00:48.336Z",
+  "generatedAt": "2026-12-15T01:20:30.264Z",
+  "publicationsFetchedAt": "2026-12-15T01:20:30.264Z",
+  "trialsFetchedAt": "2026-12-15T01:20:30.264Z",
   "publications": [
     {
-      "id": "pmid:43145603",
+      "id": "pmid:42753464",
       "source": "PubMed",
-      "title": "Weight and Body-Composition Outcomes in a Nurse-Led Weight-Management Service: A Real-World Retrospective Evaluation.",
-      "authors": "Mitchell IG, Hall A, Henry JA, Rider OJ, Mitchell ARJ",
+      "title": "Ghrelin attenuates hypoxia-induced mitochondrial oxidative stress damage in HTR-8/SVneo trophoblasts.",
+      "authors": "Feng W, Fu X, Hu N, Chen R, Zhang L",
+      "journal": "Tissue & cell",
+      "date": "2027-02-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42753464/",
+      "summary": "ghrelin attenuates hypoxia induced mitochondrial oxidative stress damage in htr 8 svneo trophoblasts"
+    },
+    {
+      "id": "pmid:43182920",
+      "source": "PubMed",
+      "title": "GLP-1 receptor expression in neuroendocrine tumours: Potential implications for the use of GLP-1 receptor agonists.",
+      "authors": "Majumder M, Kyi M, Fourlanos S, Shen AJ, Chiang C",
+      "journal": "Endocrine oncology (Bristol, England)",
+      "date": "2026-12-14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182920/",
+      "summary": "glp 1 receptor expression in neuroendocrine tumours potential implications for the use of glp 1 receptor agonists"
+    },
+    {
+      "id": "pmid:43181990",
+      "source": "PubMed",
+      "title": "Semaglutide and Tirzepatide in Adults with Type 1 Diabetes: A Systematic Review and Single-Arm Meta-Analysis of Continuous Glucose Monitoring and Metabolic Outcomes.",
+      "authors": "Chiappa GR, Agarwal S, Chagas GCL, Tamega MEC, da Costa Y",
+      "journal": "Diabetes technology & therapeutics",
+      "date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181990/",
+      "summary": "semaglutide and tirzepatide in adults with type 1 diabetes a systematic review and single arm meta analysis of continuous glucose monitoring and metabolic outcomes"
+    },
+    {
+      "id": "pmid:43181455",
+      "source": "PubMed",
+      "title": "When Pharmacotherapy Meets Altered Anatomy After Metabolic Bariatric Surgery.",
+      "authors": "Kermansaravi M, Shikora SA",
       "journal": "Diabetes, obesity & metabolism",
-      "date": "2026-12-06",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43145603/",
-      "summary": "weight and body composition outcomes in a nurse led weight management service a real world retrospective evaluation"
+      "date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181455/",
+      "summary": "when pharmacotherapy meets altered anatomy after metabolic bariatric surgery"
     },
     {
-      "id": "pmid:43143442",
+      "id": "pmid:43181434",
       "source": "PubMed",
-      "title": "Cumulative GLP-1 receptor agonist exposure and nutritional deficiencies during obesity treatment: The role of weight loss.",
-      "authors": "Reges O, Winter EE, Sagy YW, Abu Ahmad W, Arbel R",
-      "journal": "European journal of internal medicine",
-      "date": "2026-12-05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43143442/",
-      "summary": "cumulative glp 1 receptor agonist exposure and nutritional deficiencies during obesity treatment the role of weight loss"
+      "title": "Changes in Anatomic Measures Following Tirzepatide Treatment in SURMOUNT-OSA.",
+      "authors": "Schwab R, Malhotra A, Grunstein R, Busetto L, Aronne LJ",
+      "journal": "Diabetes, obesity & metabolism",
+      "date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181434/",
+      "summary": "changes in anatomic measures following tirzepatide treatment in surmount osa"
     },
     {
-      "id": "pmid:43142513",
+      "id": "pmid:43181387",
       "source": "PubMed",
-      "title": "Weight Management in Type 2 Diabetes: Lifestyle, Pharmacological, and Surgical Strategies for Achieving Remission and Normoglycemia.",
-      "authors": "Duque N, Romera IC, Ortega E",
-      "journal": "Diabetes therapy : research, treatment and education of diabetes and related disorders",
-      "date": "2026-12-05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43142513/",
-      "summary": "weight management in type 2 diabetes lifestyle pharmacological and surgical strategies for achieving remission and normoglycemia"
+      "title": "Efficacy and Safety of Orforglipron in Japanese Participants With Obesity or Overweight: Subpopulation Analysis of the ATTAIN-1 Trial.",
+      "authors": "Ogawa W, Ogawa Y, Shingaki T, Oura T, Nagai Y",
+      "journal": "Diabetes, obesity & metabolism",
+      "date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181387/",
+      "summary": "efficacy and safety of orforglipron in japanese participants with obesity or overweight subpopulation analysis of the attain 1 trial"
     },
     {
-      "id": "pmid:43142447",
+      "id": "pmid:43180481",
       "source": "PubMed",
-      "title": "Differential risk of nephrolithiasis among individual GLP-1 receptor agonists in type 2 diabetes mellitus: A cohort study.",
-      "authors": "Lee PH, Liu CM, Tsai DH, Ko YL, Lu ZH",
-      "journal": "European journal of clinical pharmacology",
-      "date": "2026-12-05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43142447/",
-      "summary": "differential risk of nephrolithiasis among individual glp 1 receptor agonists in type 2 diabetes mellitus a cohort study"
+      "title": "A Fatal Case of Wernicke's Encephalopathy Attributed to Intractable Emesis During Tirzepatide Initiation.",
+      "authors": "Turner KB, Demirjian GA, Altaf R, Madruga M, Carlan S",
+      "journal": "The American journal of case reports",
+      "date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180481/",
+      "summary": "fatal case of wernicke s encephalopathy attributed to intractable emesis during tirzepatide initiation"
     },
     {
-      "id": "pmid:43142442",
+      "id": "pmid:43179998",
       "source": "PubMed",
-      "title": "Comparative review of the pharmacokinetics and pharmacodynamics of GLP-1 receptor agonists.",
-      "authors": "Aboelela O, Hazim C, Kabalan J, Macfarlane B, Ching C",
-      "journal": "European journal of clinical pharmacology",
-      "date": "2026-12-05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43142442/",
-      "summary": "comparative review of the pharmacokinetics and pharmacodynamics of glp 1 receptor agonists"
+      "title": "Biased Agonism and Receptor Trafficking in Incretin-Based Therapeutics: From Molecular Mechanisms to Clinical Translation.",
+      "authors": "Wen S, Xu Z, Dong M, Chen L, Xu C",
+      "journal": "Diabetes & metabolism",
+      "date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179998/",
+      "summary": "biased agonism and receptor trafficking in incretin based therapeutics from molecular mechanisms to clinical translation"
     },
     {
-      "id": "pmid:43142389",
+      "id": "pmid:43179848",
       "source": "PubMed",
-      "title": "Too much of a good thing? The influence of pre-injury BMI reduction, treatment duration, and GLP-1 potency on outcomes following hip fracture surgery.",
-      "authors": "Goldstein A, Vu N, Kerut C, Ganta A, Konda S",
-      "journal": "European journal of orthopaedic surgery & traumatology : orthopedie traumatologie",
-      "date": "2026-12-05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43142389/",
-      "summary": "too much of a good thing the influence of pre injury bmi reduction treatment duration and glp 1 potency on outcomes following hip fracture surgery"
-    },
-    {
-      "id": "pmid:43139089",
-      "source": "PubMed",
-      "title": "The ocular GIP/GIPR axis: a scoping review of experimental evidence and ocular outcomes associated with dual incretin agonism.",
-      "authors": "Wang Z, Liu Y, Zich LW",
-      "journal": "Experimental eye research",
-      "date": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139089/",
-      "summary": "ocular gip gipr axis a scoping review of experimental evidence and ocular outcomes associated with dual incretin agonism"
+      "title": "GLP-1-based therapy discontinuation and gestational weight gain: a scoping review of reporting and evidence gaps.",
+      "authors": "Koleilat M, Qandeel Y, Botan H",
+      "journal": "European journal of obstetrics, gynecology, and reproductive biology",
+      "date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179848/",
+      "summary": "glp 1 based therapy discontinuation and gestational weight gain a scoping review of reporting and evidence gaps"
     },
     {
       "id": "pmid:43130680",
@@ -83,6 +103,26 @@
       "date": "2026-12-03",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43130680/",
       "summary": "bpc 157 and other peptides old and new hypes challenges"
+    },
+    {
+      "id": "pmid:43175018",
+      "source": "PubMed",
+      "title": "Far Beyond Weight Loss: GLP-1 and Dual GIP/GLP-1 Receptor Agonists, Eating Behavior, and Eating Disorder Risk-A Narrative Review.",
+      "authors": "de Mello Neto SAA, Nogueira RJN, Hortencio TDR",
+      "journal": "Nutrients",
+      "date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175018/",
+      "summary": "far beyond weight loss glp 1 and dual gip glp 1 receptor agonists eating behavior and eating disorder risk a narrative review"
+    },
+    {
+      "id": "pmid:43178689",
+      "source": "PubMed",
+      "title": "Semaglutide-associated generalized anhedonia with positive dechallenge and rechallenge: A case report.",
+      "authors": "Vlahović D",
+      "journal": "The mental health clinician",
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178689/",
+      "summary": "semaglutide associated generalized anhedonia with positive dechallenge and rechallenge a case report"
     },
     {
       "id": "pmid:43000036",
@@ -125,34 +165,44 @@
       "summary": "protein and peptide based inflammatory markers in psoriatic keratinocyte hyperproliferation"
     },
     {
-      "id": "pmid:43145878",
+      "id": "pmid:43178861",
       "source": "PubMed",
-      "title": "[Corrigendum: Safety management of incretin-based obesity therapy: expert consensus on the use of semaglutide and tirzepatide (Problems of Endocrinology. 2026;72(3):36-43. https://doi.org/10.14341/probl13784)].",
-      "authors": "Troshina EA, Antsiferov MB, Ametov AS, Bakulin IG, Galstyan GR",
-      "journal": "Problemy endokrinologii",
+      "title": "Incretin-based therapy in partial lipodystrophy: emerging evidence and unresolved clinical questions.",
+      "authors": "Chaturvedi R, Pradhan A, Mathew A, Sharma M, Goyal M",
+      "journal": "Frontiers in endocrinology",
       "date": "2026-11-27",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43145878/",
-      "summary": "corrigendum safety management of incretin based obesity therapy expert consensus on the use of semaglutide and tirzepatide problems of endocrinology 2026 72 3 36 43 https doi org 10 14341 probl13784"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178861/",
+      "summary": "incretin based therapy in partial lipodystrophy emerging evidence and unresolved clinical questions"
     },
     {
-      "id": "pmid:43140741",
+      "id": "pmid:43174912",
       "source": "PubMed",
-      "title": "Efficacy and Safety of Oral GLP-1 Receptor Agonists for Weight Loss in Adults Without Diabetes: An Updated Meta-Analysis.",
-      "authors": "Patel PG, Masood M, Chughtai MA, Masood Qureshi S, Wajid H",
-      "journal": "Clinical medicine insights. Endocrinology and diabetes",
+      "title": "Nutritional Counseling, Weight-Loss Outcomes, and Reported Adverse Events During Pharmacological Obesity Treatment: A Real-World Retrospective Cohort Study from Brazil.",
+      "authors": "Bersch-Ferreira AC, Johnson H, De Araujo RL, Huang DR, Marcadenti A",
+      "journal": "Nutrients",
       "date": "2026-11-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140741/",
-      "summary": "efficacy and safety of oral glp 1 receptor agonists for weight loss in adults without diabetes an updated meta analysis"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43174912/",
+      "summary": "nutritional counseling weight loss outcomes and reported adverse events during pharmacological obesity treatment a real world retrospective cohort study from brazil"
     },
     {
-      "id": "pmid:43141171",
+      "id": "pmid:43175162",
       "source": "PubMed",
-      "title": "GLP-1 receptor agonists and antipsychotic-associated weight gain in child and adolescent psychiatry: a review of emerging evidence.",
-      "authors": "Mindlin SH, Khan AM, Goldblum ME",
-      "journal": "Frontiers in psychiatry",
-      "date": "2026-11-20",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43141171/",
-      "summary": "glp 1 receptor agonists and antipsychotic associated weight gain in child and adolescent psychiatry a review of emerging evidence"
+      "title": "Obesity Management and Cardiovascular Outcomes: Current Therapeutic Strategies.",
+      "authors": "Vinciguerra F, Milluzzo A, Di Giacomo Barbagallo F, Di Marco M, Bosco G",
+      "journal": "Journal of clinical medicine",
+      "date": "2026-11-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175162/",
+      "summary": "obesity management and cardiovascular outcomes current therapeutic strategies"
+    },
+    {
+      "id": "pmid:43175130",
+      "source": "PubMed",
+      "title": "Examining the Obesity-Chronic Rhinosinusitis Axis: Associations, Mechanisms, and Impact of Weight Loss.",
+      "authors": "Thatte S, Jiang N, Elisha DH, Chaaban MR",
+      "journal": "Journal of clinical medicine",
+      "date": "2026-11-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175130/",
+      "summary": "examining the obesity chronic rhinosinusitis axis associations mechanisms and impact of weight loss"
     },
     {
       "id": "pmid:43063014",
@@ -183,16 +233,6 @@
       "date": "2026-11-09",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43006127/",
       "summary": "patients use google to ask questions about the structure function and risks of peptide use in orthopaedic surgery"
-    },
-    {
-      "id": "pmid:43143955",
-      "source": "PubMed",
-      "title": "Wernicke's Encephalopathy Following Glucagon-like Peptide-1 (GLP-1) Receptor Agonist Use: A Case Report.",
-      "authors": "Milligan A, Timmons JG",
-      "journal": "Cureus",
-      "date": "2026-11-05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43143955/",
-      "summary": "wernicke s encephalopathy following glucagon like peptide 1 glp 1 receptor agonist use a case report"
     },
     {
       "id": "pmid:43122278",
@@ -275,16 +315,6 @@
       "summary": "2026 isass spine bone graft policy update class iii technologies and contemporary evidence maturation"
     },
     {
-      "id": "pmid:43140731",
-      "source": "PubMed",
-      "title": "Musculoskeletal health in people living with obesity and the effects of glucagon-like peptide-1 receptor agonists on bone, muscle, and joints: a narrative review.",
-      "authors": "Paccou J, Rolvien T, Hauser B, Sølling AS, Anastasilakis AD",
-      "journal": "Therapeutic advances in musculoskeletal disease",
-      "date": "2026-10-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140731/",
-      "summary": "musculoskeletal health in people living with obesity and the effects of glucagon like peptide 1 receptor agonists on bone muscle and joints a narrative review"
-    },
-    {
       "id": "pmid:42885452",
       "source": "PubMed",
       "title": "Human evidence for BPC-157 in orthopaedic and regenerative medicine: a systematic review of efficacy and safety.",
@@ -365,6 +395,16 @@
       "summary": "ghrelin receptor blockade restricts hepatic echinococcus granulosus infection by suppressing host cell proliferation and enhancing fibrotic encapsulation"
     },
     {
+      "id": "pmid:43181768",
+      "source": "PubMed",
+      "title": "Comparative effectiveness of GLP-1 receptor agonists, SGLT2 inhibitors, DPP-4 inhibitors, and sulfonylureas on weight change among people with HIV: a real-world longitudinal cohort study.",
+      "authors": "Haidar L, Crane HM, Nance RM, Whitney BM, Kyle RP",
+      "journal": "BMC medicine",
+      "date": "2026-09-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181768/",
+      "summary": "comparative effectiveness of glp 1 receptor agonists sglt2 inhibitors dpp 4 inhibitors and sulfonylureas on weight change among people with hiv a real world longitudinal cohort study"
+    },
+    {
       "id": "pmid:42794771",
       "source": "PubMed",
       "title": "BPC 157 in Rodent Ischemia-Reperfusion Injury: A Critical Review of Preclinical Evidence.",
@@ -373,26 +413,6 @@
       "date": "2026-09-19",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42794771/",
       "summary": "bpc 157 in rodent ischemia reperfusion injury a critical review of preclinical evidence"
-    },
-    {
-      "id": "pmid:43145341",
-      "source": "PubMed",
-      "title": "Investigation of GLP-1RA semaglutide and systemic inflammation index ratios in type 2 diabetes with and without retinopathy: a retrospective study.",
-      "authors": "Alhalwani AY, Hafez SY, Alkhomri Z, Bamusa A, Alsubaie N",
-      "journal": "BMC endocrine disorders",
-      "date": "2026-09-15",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43145341/",
-      "summary": "investigation of glp 1ra semaglutide and systemic inflammation index ratios in type 2 diabetes with and without retinopathy a retrospective study"
-    },
-    {
-      "id": "pmid:42753464",
-      "source": "PubMed",
-      "title": "Ghrelin attenuates hypoxia-induced mitochondrial oxidative stress damage in HTR-8/SVneo trophoblasts.",
-      "authors": "Feng W, Fu X, Hu N, Chen R, Zhang L",
-      "journal": "Tissue & cell",
-      "date": "2026-09-10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42753464/",
-      "summary": "ghrelin attenuates hypoxia induced mitochondrial oxidative stress damage in htr 8 svneo trophoblasts"
     },
     {
       "id": "pmid:42419889",
@@ -475,26 +495,6 @@
       "summary": "effect of growth hormone releasing hormone on cognition and brain connectivity in adults with cognition ranging from normal to mild cognitive impairment"
     },
     {
-      "id": "pmid:43147166",
-      "source": "PubMed",
-      "title": "[Diagnosis-specific assessment of benefits and risks of semaglutide therapy in patients with eating disorders].",
-      "authors": "Rozhdestvenskaya VA, Yuzbashyan PG",
-      "journal": "Zhurnal nevrologii i psikhiatrii imeni S.S. Korsakova",
-      "date": "2026-01-01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43147166/",
-      "summary": "diagnosis specific assessment of benefits and risks of semaglutide therapy in patients with eating disorders"
-    },
-    {
-      "id": "pmid:43140309",
-      "source": "PubMed",
-      "title": "GLP-1-Based Therapies in Established Heart Failure: A Phenotype-Stratified Systematic Review and Meta-Analysis.",
-      "authors": "Zhang N, Sun Q, Chen B, Meng L, Zhang Y",
-      "journal": "Cardiovascular therapeutics",
-      "date": "2026-01-01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140309/",
-      "summary": "glp 1 based therapies in established heart failure a phenotype stratified systematic review and meta analysis"
-    },
-    {
       "id": "pmid:42538058",
       "source": "PubMed",
       "title": "Efficacy and Safety of Tesamorelin in People Living With HIV (PLWH) With Lipodystrophy: A Systematic Review and Meta-Analysis.",
@@ -507,34 +507,484 @@
   ],
   "trials": [
     {
-      "id": "NCT07812597",
+      "id": "NCT07592546",
       "source": "ClinicalTrials.gov",
-      "title": "A Study Evaluating Safety and Tolerability of Switching From Semaglutide to Zovaglutide in Adults With Obesity (HORIZON-SWITCH-SZ)",
+      "title": "Translational Health Research Into Vascular and Neurocognitive Effects of Weight Loss",
       "status": "RECRUITING",
-      "phase": "PHASE2",
-      "date": "2026-12-07",
-      "url": "https://clinicaltrials.gov/study/NCT07812597",
-      "summary": "The main purpose of this study is to evaluate the safety and tolerability of continuing treatment with zovaglutide injection following titration to 2.4 mg semaglutide injection in adult participants with obesity."
+      "phase": "PHASE4",
+      "date": "2026-12-14",
+      "url": "https://clinicaltrials.gov/study/NCT07592546",
+      "summary": "The goal of this clinical trial is to learn about the nature of brain abnormalities associated with excess body fat in healthy adults aged 35-55. The main questions it aims to answer are:\n\n* Will excessive fat be associated with brain abnormalities on MRI measures?\n* Will weight loss change brain health on MRI measures?\n\nParticipants will:\n\n* Self-administer study drug, semaglutide, once a week for 80 weeks\n* Complete metabolic and basic body measurements\n* Complete cognitive, mood, and dietary "
     },
     {
-      "id": "NCT06345079",
+      "id": "NCT07931599",
       "source": "ClinicalTrials.gov",
-      "title": "Cessation of Somatostatin Analogues After PRRT in Mid, Hind-Gut and Pancreatic Neuroendocrine Tumours",
+      "title": "A Research Study Investigating How Well Zenagamtide at Lower Dose Levels Lowers Blood Sugar and Body Weight Compared to Semaglutide at Lower Dose Levels in People With Type 2 Diabetes Treated With Metformin, Sodium-Glucose Cotransporter 2 Inhibitors (SGLT2i), or Both",
       "status": "RECRUITING",
-      "phase": "PHASE2",
-      "date": "2026-12-07",
-      "url": "https://clinicaltrials.gov/study/NCT06345079",
-      "summary": "Neuroendocrine tumours (NETs) are slow growing cancers, which commonly present as metastatic incurable disease. Some neuroendocrine tumours, termed functional NETs, overproduce hormones which result in a variety of symptoms. However, approximately 75% of NETs are considered non-functional meaning that they do not result in hormone overproduction. The main treatment for both functional and non-functional NETs is somatostatin analogues (SSA, a type of inhibitory hormone). These drugs slow tumour g"
+      "phase": "PHASE3",
+      "date": "2026-12-14",
+      "url": "https://clinicaltrials.gov/study/NCT07931599",
+      "summary": "The study is testing zenagamtide in participants with type 2 diabetes. The purpose of this clinical study is to find out if zenagamtide is safe and effective for treating people who have type 2 diabetes. Participants will either get zenagamtide or semaglutide. Which treatment participants get is decided by chance. Zenagamtide is a new medicine that doctors cannot prescribe yet, but it has been tested in humans before."
     },
     {
-      "id": "NCT07423481",
+      "id": "NCT07817823",
       "source": "ClinicalTrials.gov",
-      "title": "Weight Trajectories and Predictive Factors After Semaglutide in Patients With Grade 3 and Complicated Obesity",
+      "title": "Yeast Protein Supplementation and Muscle Preservation During GLP-1RA-Induced Weight Loss",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "date": "2026-12-14",
+      "url": "https://clinicaltrials.gov/study/NCT07817823",
+      "summary": "The goal of this clinical trial is to evaluate whether yeast protein supplementation can help preserve lean body mass and muscle function in adults with overweight or obesity receiving GLP-1 receptor agonist-related treatment for weight loss. The main questions it aims to answer are: 1. Does yeast protein supplementation reduce the loss of lean body mass during GLP-1RA-related weight loss? 2. Does yeast protein supplementation improve or preserve muscle function? 3. Does yeast protein supplement"
+    },
+    {
+      "id": "NCT06967558",
+      "source": "ClinicalTrials.gov",
+      "title": "The Role of Islet GLP-1 in the Pathogenesis of Prediabetes",
+      "status": "RECRUITING",
+      "phase": "PHASE2",
+      "date": "2026-12-14",
+      "url": "https://clinicaltrials.gov/study/NCT06967558",
+      "summary": "We recently demonstrated that blockade of Glucagon-Like Peptide-1's (GLP-1) receptor (GLP1R) results in changes in islet function without changes in circulating GLP-1. These effects are more pronounced in people with early type 2 diabetes (T2DM) in keeping with increased expression of PC-1/3 and GLP-1 that is observed in diabetic islets. However, its regulation is at present unknown. At present it is unknown if these abnormalities develop in prediabetes and whether they contribute to the phenoty"
+    },
+    {
+      "id": "NCT03811561",
+      "source": "ClinicalTrials.gov",
+      "title": "A Research Study to Look at How Semaglutide Compared to Placebo Affects Diabetic Eye Disease in People With Type 2 Diabetes",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phase": "PHASE3",
+      "date": "2026-12-14",
+      "url": "https://clinicaltrials.gov/study/NCT03811561",
+      "summary": "This study will look at the long-term effects of semaglutide (active medicine) on diabetic eye disease when compared to placebo (dummy medicine). The study will be performed in people with type 2 diabetes. Participants will either get semaglutide or placebo in addition to their diabetes medicines - which treatment the participant gets is decided by chance. Participants will inject the study medicine using a pen-injector. The medicine must be injected in a skin fold in the stomach, thigh or upper"
+    },
+    {
+      "id": "NCT07701460",
+      "source": "ClinicalTrials.gov",
+      "title": "Assessing Follow up Trajectories in Eating, Routines, and Weight After GLP-1",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "date": "2026-12-14",
+      "url": "https://clinicaltrials.gov/study/NCT07701460",
+      "summary": "Many people who use GLP-1 medications (such as semaglutide or tirzepatide) achieve meaningful weight loss, but maintaining that weight loss off after stopping the medication can be very challenging. Researchers at Tufts University are conducting a study to learn whether a digital lifestyle program can help people maintain their weight loss after they stop taking a GLP-1 medication.\n\nAdults who have recently stopped a GLP-1 medication may be eligible to participate. Participants will be randomly "
+    },
+    {
+      "id": "NCT06500065",
+      "source": "ClinicalTrials.gov",
+      "title": "68Ga-DOTATATE PET/CT for the Diagnosis of Soft Tissue Sarcomas",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "date": "2026-12-14",
+      "url": "https://clinicaltrials.gov/study/NCT06500065",
+      "summary": "This trial studies how well 68Ga-DOTATATE digital PET/CT work in diagnosing soft tissue sarcoma. 68Ga-DOTATATE is a radiotracer that may improve image quality of PET imaging. PET is an established imaging technique that utilizes small amounts of radioactivity attached to very minimal amounts of tracer, in the case of this research, 68Ga-DOTATATE. CT images provide an exact outline of organs and potential inflammatory tissue where it occurs in patient's body. 68Ga-DOTATATE digital PET/CT may work"
+    },
+    {
+      "id": "NCT07908823",
+      "source": "ClinicalTrials.gov",
+      "title": "ERCG vs Intensive Lifestyle Intervention for Weight Regain After GLP-1 RA Discontinuation",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "date": "2026-12-11",
+      "url": "https://clinicaltrials.gov/study/NCT07908823",
+      "summary": "This randomized controlled trial aims to evaluate the efficacy and safety of Endoscopic Radial Compression Gastroplasty (ERCG) in mitigating weight regain following discontinuation of glucagon-like peptide-1 receptor agonists (GLP-1 RAs). Approximately 60 adults with prior GLP-1 RA use and confirmed weight rebound after treatment cessation will be randomized 1:1 to either ERCG combined with Intensive Lifestyle Intervention (ILI), or ILI alone.\n\nThe primary outcome is the between-group difference"
+    },
+    {
+      "id": "NCT07845500",
+      "source": "ClinicalTrials.gov",
+      "title": "A Study to Learn About Switching to a Monthly Study Medicine Called Berobenatide (PF-08653944) to Help Keep Weight Off in People With Overweight or Obesity",
+      "status": "RECRUITING",
+      "phase": "PHASE3",
+      "date": "2026-12-11",
+      "url": "https://clinicaltrials.gov/study/NCT07845500",
+      "summary": "The purpose of this study is to learn about the safety and effectiveness of berobenatide in adults with overweight or obesity who have already lost weight while taking semaglutide or tirzepatide. The study does not include people with diabetes.\n\nParticipants will be in the study for about 11 months."
+    },
+    {
+      "id": "NCT07298915",
+      "source": "ClinicalTrials.gov",
+      "title": "The Effect of Exercise and Tirzepatide on Weight and Health Outcomes (EXER-MED)",
+      "status": "RECRUITING",
+      "phase": "PHASE4",
+      "date": "2026-12-11",
+      "url": "https://clinicaltrials.gov/study/NCT07298915",
+      "summary": "The goal of this pilot clinical trial is to learn whether it is feasible to add supervised exercise to treatment with a weight loss medication (tirzepatide), and to estimate how much exercise adds to the effects of the medication alone. The study will randomize 24 adults, 30-65 years old, with overweight (with an additional cardiometabolic risk factor) or obesity who are about to start tirzepatide with their own health care provider.\n\nThe main questions it will answer are:\n\n* Can we recruit, ret"
+    },
+    {
+      "id": "NCT07932925",
+      "source": "ClinicalTrials.gov",
+      "title": "A Study to Learn About the Safety and Effectiveness of Berobenatide in Women With Urine Leakage and With Obesity or Overweight (VESPER-SUI)",
+      "status": "RECRUITING",
+      "phase": "PHASE3",
+      "date": "2026-12-11",
+      "url": "https://clinicaltrials.gov/study/NCT07932925",
+      "summary": "The purpose of this study is to learn about the safety and effectiveness of berobenatide in adult women who have both stress urinary incontinence (SUI) and obesity or overweight.\n\nParticipants will be in the study for about 63 weeks"
+    },
+    {
+      "id": "NCT04939610",
+      "source": "ClinicalTrials.gov",
+      "title": "A Study of 177Lu-FAP-2286 in Advanced Solid Tumors",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phase": "PHASE1, PHASE2",
+      "date": "2026-12-11",
+      "url": "https://clinicaltrials.gov/study/NCT04939610",
+      "summary": "Fibroblast activation protein (FAP) is a cell surface protein that is highly expressed on the surface of cancer-associated fibroblasts (CAFs) present in the tumor microenvironment of most epithelial cancers, whereas limited expression of FAP is observed in normal tissues. In some cancers of mesenchymal origin, notably sarcoma and mesothelioma, FAP expression has also been observed on the tumor cells themselves. Given the restricted expression profile, FAP is a promising target for peptide-target"
+    },
+    {
+      "id": "NCT07989553",
+      "source": "ClinicalTrials.gov",
+      "title": "Diet Versus GLP-1 Receptor Agonists in Women With Obesity in Qatar",
       "status": "RECRUITING",
       "phase": "Not specified",
-      "date": "2026-12-07",
-      "url": "https://clinicaltrials.gov/study/NCT07423481",
-      "summary": "SEMAFOLLOW is a real-world follow-up study examining the outcomes of individuals treated with WEGOVY® (semaglutide 2.4 mg) under the temporary authorisation for use (ATU) and early access programme in France. This study evaluates weight change, treatment strategies and well-being, drawing on the expertise of teams from various specialist obesity centres in France."
+      "date": "2026-12-11",
+      "url": "https://clinicaltrials.gov/study/NCT07989553",
+      "summary": "Obesity is common in women in Qatar. Diet and glucagon-like peptide-1 receptor agonists (GLP-1 RAs) are the main non-surgical treatments, but weight loss varies widely between women. This study follows 200 women with obesity at Sidra Medicine who start either diet alone or a GLP-1 RA plus diet, as chosen by their doctor. Weight, body composition, blood tests, diet and physical activity are measured, and blood and stool samples are collected, before treatment and after 3 and 6 months. The study c"
+    },
+    {
+      "id": "NCT07988838",
+      "source": "ClinicalTrials.gov",
+      "title": "Muscle, Soft Tissue, and Functional Changes Under GLP-1 and GIP/GLP-1 Agonist Therapy",
+      "status": "RECRUITING",
+      "phase": "Not specified",
+      "date": "2026-12-11",
+      "url": "https://clinicaltrials.gov/study/NCT07988838",
+      "summary": "This observational study aims to investigate changes in muscle and soft tissue characteristics, body composition, dietary intake, and functional performance in adults starting glucagon-like peptide-1 (GLP-1) receptor agonist or dual GIP/GLP-1 receptor agonist therapy for weight management. Although these medications are highly effective for weight loss, weight reduction may also be accompanied by decreases in lean body mass alongside fat mass. Participants aged 18 to 65 years who are newly presc"
+    },
+    {
+      "id": "NCT06548490",
+      "source": "ClinicalTrials.gov",
+      "title": "GLP-1R Agonist Treatment for Opioid Use Disorder",
+      "status": "RECRUITING",
+      "phase": "PHASE2",
+      "date": "2026-12-11",
+      "url": "https://clinicaltrials.gov/study/NCT06548490",
+      "summary": "The goal of this clinical trial is to learn if semaglutide can reduce illicit opioid use in adults in outpatient treatment for opioid use disorder, and who are receiving either buprenorphine or methadone maintenance treatment. The main question it aims to answer is:\n\n• Does semaglutide increase the likelihood that participants will refrain from using illicit and nonprescribed opioids?\n\nThe investigators will compare semaglutide to a placebo (a needle prick that contains no drug) to see if semagl"
+    },
+    {
+      "id": "NCT07915609",
+      "source": "ClinicalTrials.gov",
+      "title": "A Study to Learn About Berobenatide Given Once Weekly in Adults With Knee Osteoarthritis and Overweight or Obesity With or Without Type 2 Diabetes (VESPER-OA 2)",
+      "status": "RECRUITING",
+      "phase": "PHASE3",
+      "date": "2026-12-11",
+      "url": "https://clinicaltrials.gov/study/NCT07915609",
+      "summary": "The purpose of this clinical study is to learn about the safety and effects of berobenatide (PF-08653944) for the treatment of knee osteoarthritis in adults with overweight or obesity with and without type 2 diabetes. The study will last 52 weeks and compare the effects of berobenatide compared to placebo on knee pain, physical function, and body weight. Study activities will include blood tests, knee pain assessment, physical function questionnaires and body measurements."
+    },
+    {
+      "id": "NCT07919678",
+      "source": "ClinicalTrials.gov",
+      "title": "A Study to Learn About Study Medicine Called Berobenatide in Adults With Knee Pain and Overweight or Obesity (VESPER-OA 1)",
+      "status": "RECRUITING",
+      "phase": "PHASE3",
+      "date": "2026-12-11",
+      "url": "https://clinicaltrials.gov/study/NCT07919678",
+      "summary": "The purpose of this clinical study is to learn about the safety and effects of berobenatide (PF-08653944) for the treatment of knee osteoarthritis in adults with overweight or obesity. The study will last 52 weeks and compare the effects of berobenatide compared to placebo on knee pain, physical function, and body weight. Study activities will include blood tests, knee pain assessment, physical function questionnaires and body measurements."
+    },
+    {
+      "id": "NCT07599228",
+      "source": "ClinicalTrials.gov",
+      "title": "Using Virtual Reality to Teach Mindfulness to People With Migraine",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "date": "2026-12-11",
+      "url": "https://clinicaltrials.gov/study/NCT07599228",
+      "summary": "The aim of this clinical trial is to learn if people with migraine can learn a type of biobehavioral therapy called Acceptance and Commitment Therapy (ACT) by using a virtual reality headset. Researchers are studying if this type of mindfulness therapy helps to decrease migraine-related disability. Participants will be randomized to treatment as usual or active virtual reality groups for four weeks. Everyone will keep symptom diaries, complete surveys, attend two clinic visits, and have two bloo"
+    },
+    {
+      "id": "NCT06782932",
+      "source": "ClinicalTrials.gov",
+      "title": "Comparing Neoadjuvant/Adjuvant GVAX vs a mKRASvax Given With Anti-PD-1 and Anti-CD137 for Surgically Resectable Pancreatic Cancer",
+      "status": "RECRUITING",
+      "phase": "PHASE1, PHASE2",
+      "date": "2026-12-10",
+      "url": "https://clinicaltrials.gov/study/NCT06782932",
+      "summary": "The purpose of this study is to determine the optimal dose of AGEN2373 that is safe when given in combination with balstilimab and Pancreatic GVAX Whole Cell Vaccine and evaluate the safety and clinical activity of balstilimab and AGEN2373 in combination with GVAX (Arm 1) or mKRASvax (Arm 2) in surgically resectable pancreatic adenocarcinoma."
+    },
+    {
+      "id": "NCT07575399",
+      "source": "ClinicalTrials.gov",
+      "title": "Efficacy, Safety and Tolerability of Switching From Glucagon-like Peptide-1 Receptor Agonists (GLP-1RA) to Maridebart Cafraglutide in Adults With Obesity or Overweight (MARITIME-SWITCH)",
+      "status": "RECRUITING",
+      "phase": "PHASE3",
+      "date": "2026-12-10",
+      "url": "https://clinicaltrials.gov/study/NCT07575399",
+      "summary": "Efficacy, safety and tolerability of switching from GLP-1RA to maridebart cafraglutide in adults with obesity or overweight."
+    },
+    {
+      "id": "NCT07466017",
+      "source": "ClinicalTrials.gov",
+      "title": "A Study of CS060380 Tablets in Patients With MASH and Obesity",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phase": "PHASE2",
+      "date": "2026-12-10",
+      "url": "https://clinicaltrials.gov/study/NCT07466017",
+      "summary": "this study is looking at a new investigational medicine called CS060380, when used together with semaglutide, in adults who have both metabolic dysfunction-associated steatohepatitis (MASH) and obesity. MASH is a condition where too much fat builds up in the liver, leading to inflammation and damage. Obesity is a major risk factor for this condition.\n\nThis is a Phase II clinical trial, which means we are testing the medicine to see if it works and is safe. The study will last up to 54 weeks, whi"
+    },
+    {
+      "id": "NCT07936838",
+      "source": "ClinicalTrials.gov",
+      "title": "Effects of a Gut-Active Peptide That Stimulates GLP-1 Release on Appetite and Satiety in Healthy Adults With Overweight",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "date": "2026-12-10",
+      "url": "https://clinicaltrials.gov/study/NCT07936838",
+      "summary": "The goal of this study is to see if a daily supplement called Lembas Edge™ helps control appetite and fullness in healthy adults who are overweight. The main questions it aims to answer are:\n\n1. Does taking Lembas Edge™ help reduce hunger and improve feelings of fullness (appetite and satiety)?\n2. How does the supplement affect body weight, body mass index (BMI), waist size, food cravings (\"food noise\"), and digestion?\n\nResearchers will compare two different doses of Lembas Edge™ to a placebo (a"
+    },
+    {
+      "id": "NCT07699432",
+      "source": "ClinicalTrials.gov",
+      "title": "Different Kinematics Within a Single-File System and Postoperative Pain",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phase": "NA",
+      "date": "2026-12-10",
+      "url": "https://clinicaltrials.gov/study/NCT07699432",
+      "summary": "The goal of this clinical trial is to evaluating the influence of single file rotary system for root canal instrumentation using different kinematics on postoperative pain, the primary purpose: measuring post-operative pain by Numerical rating scale in a cohort population treatyed in Jordan Universoit of science and technology post graduate clinics with previously intittaed root canal treatement and could include any of the following: sex/gender, age groups (18-65 ), and healthy volunteers.\n\nThe"
+    },
+    {
+      "id": "NCT07463846",
+      "source": "ClinicalTrials.gov",
+      "title": "A Study to Evaluate ALN-2232 in Participants With Obesity",
+      "status": "RECRUITING",
+      "phase": "PHASE1, PHASE2",
+      "date": "2026-12-10",
+      "url": "https://clinicaltrials.gov/study/NCT07463846",
+      "summary": "The purpose of this study is to:\n\n* evaluate the safety, tolerability, efficacy, pharmacokinetics (PK), and pharmacodynamics (PD) of single ascending doses of ALN-2232 in patients with obesity\n* evaluate the safety, tolerability, efficacy, PK, and PD of multiple doses of ALN-2232 in patients with obesity\n* evaluate the safety, tolerability, efficacy, PK, and PD of multiple doses of ALN-2232 co-initiated with tirzepatide in patients with obesity"
+    },
+    {
+      "id": "NCT07559500",
+      "source": "ClinicalTrials.gov",
+      "title": "Tirzepatide s Dopaminergic Effects in Alcohol Use Disorders (AUD)",
+      "status": "RECRUITING",
+      "phase": "PHASE1",
+      "date": "2026-12-10",
+      "url": "https://clinicaltrials.gov/study/NCT07559500",
+      "summary": "Background:\n\nGlucagon-like peptide 1 (GLP-1) agonist drugs are used to treat diabetes and aid weight loss. They may also help reduce cravings for drugs and alcohol. Researchers want to know if a GLP-1 drug (tirzepatide) can lessen the urge to drink in people with alcohol use disorder (AUD).\n\nObjective:\n\nTo learn how the brains of people with AUD respond to a GLP-1 drug.\n\nEligibility:\n\nPeople aged 21 to 65 years with AUD who are non-treatment seeking. They must be enrolled in protocol 14-AA-0181."
+    },
+    {
+      "id": "NCT07112872",
+      "source": "ClinicalTrials.gov",
+      "title": "A Study to Compare Different Doses of Tifeglipron (RO7795081) With Placebo or Semaglutide in People With Type 2 Diabetes",
+      "status": "RECRUITING",
+      "phase": "PHASE2",
+      "date": "2026-12-10",
+      "url": "https://clinicaltrials.gov/study/NCT07112872",
+      "summary": "This multicenter, randomized, double-blind, placebo- and open-label active comparator-controlled, parallel-group, dose-range-finding, Phase II study aims to evaluate the efficacy, tolerability, and safety of different doses of tifeglipron for glycemic control in adult participants with Type 2 diabetes mellitus (T2D)."
+    },
+    {
+      "id": "NCT07770841",
+      "source": "ClinicalTrials.gov",
+      "title": "Research Study on How Well Oral Semaglutide Works for Weight Loss in Adults With Excess Body Weight",
+      "status": "RECRUITING",
+      "phase": "PHASE3",
+      "date": "2026-12-10",
+      "url": "https://clinicaltrials.gov/study/NCT07770841",
+      "summary": "The purpose of this study is to see how oral semaglutide, when taken in lower doses help lowering of body weight in participants with excess body weight when compared to 'dummy' tablets (placebo). Results from this study will help select the most optimal lower dose of oral semaglutide that can be used for treating participants living with overweight or obesity."
+    },
+    {
+      "id": "NCT07855900",
+      "source": "ClinicalTrials.gov",
+      "title": "SYNCHRONIZE®-START- A Study to Test Whether Survodutide Helps People Living With Overweight or Obesity Who do Not Have Diabetes to Lose Weight",
+      "status": "RECRUITING",
+      "phase": "PHASE3",
+      "date": "2026-12-10",
+      "url": "https://clinicaltrials.gov/study/NCT07855900",
+      "summary": "This study is open to adults with overweight or obesity. People can join the study if they have a body mass index (BMI) of 30 kg/m² or more, or a BMI of 27 kg/m² or more with at least one weight- related health problem. Participants must not have diabetes, and they must have tried to lose weight by dieting at least once in the past without success. The purpose of this study is to find out whether a medicine called survodutide helps people with overweight or obesity lose weight.\n\nThis study has 2"
+    },
+    {
+      "id": "NCT06499857",
+      "source": "ClinicalTrials.gov",
+      "title": "Semaglutide for Metabolic Intervention and Adipose Loss to Treat Atrial Fibrillation",
+      "status": "RECRUITING",
+      "phase": "PHASE3",
+      "date": "2026-12-09",
+      "url": "https://clinicaltrials.gov/study/NCT06499857",
+      "summary": "The goal of the study is to learn how a weight loss medication called semaglutide, which is used to treat obesity, in addition to standard AF treatment might affect AF, atrial fibrillation severity, and whether it changes the risk of atrial fibrillation recurring after standard AF treatments."
+    },
+    {
+      "id": "NCT07668414",
+      "source": "ClinicalTrials.gov",
+      "title": "A Research Study Investigating How Well the Medicine Zenagamtide Helps People With Excess Body Weight Lose Weight Compared to Semaglutide",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phase": "PHASE3",
+      "date": "2026-12-09",
+      "url": "https://clinicaltrials.gov/study/NCT07668414",
+      "summary": "The purpose of this study is to find out if zenagamtide is safe and effective for treating participants who have excess body weight compared to treatment with semaglutide."
+    },
+    {
+      "id": "NCT07984600",
+      "source": "ClinicalTrials.gov",
+      "title": "Impact of GLP-1 Receptor Agonists on Ocular and Systemic Microvascular Blood Flow",
+      "status": "RECRUITING",
+      "phase": "Not specified",
+      "date": "2026-12-09",
+      "url": "https://clinicaltrials.gov/study/NCT07984600",
+      "summary": "GLP-1 medications, such as Ozempic and Wegovy, are commonly used to treat diabetes and help with weight loss. Some recent studies have suggested that these medications may be linked to a rare eye condition called Non-Arteritic Anterior Ischemic Optic Neuropathy (NAION), which occurs when the optic nerve does not receive enough blood flow.\n\nHowever, researchers have not yet studied how these medications affect small blood vessels in real time after someone starts taking them. This study will use "
+    },
+    {
+      "id": "NCT05338658",
+      "source": "ClinicalTrials.gov",
+      "title": "Study of PAT in Patients With Solid Tumor Cancers",
+      "status": "RECRUITING",
+      "phase": "PHASE1",
+      "date": "2026-12-09",
+      "url": "https://clinicaltrials.gov/study/NCT05338658",
+      "summary": "This is a single center Phase I study with extension of peptide alarm therapy (PAT) administered by intratumoral (IT) injection during the 1st course of a standard of care intravenous PD-1/PD-L1 inhibitor for the treatment of locally advanced or metastatic solid tumor cancers that has failed to be controlled after one or more prior therapies including a previous PD-1/PD-L1 inhibitor"
+    },
+    {
+      "id": "NCT07685808",
+      "source": "ClinicalTrials.gov",
+      "title": "Study of Olatorepatide in Adult Participants Living With Overweight or Obesity Without Diabetes",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phase": "PHASE2",
+      "date": "2026-12-09",
+      "url": "https://clinicaltrials.gov/study/NCT07685808",
+      "summary": "This study will test an experimental drug called olatorepatide (\"study drug\") to determine how safe and effective this drug is compared to placebo and how easily the body can accept this drug at different doses and dosing schedules without causing side effects, as well as how the drug is processed in the body by participants with overweight or obesity but do not have diabetes.\n\nThe study is looking at:\n\n* What side effects the study drug might cause\n* How much study drug is in the blood at diffe"
+    },
+    {
+      "id": "NCT07224334",
+      "source": "ClinicalTrials.gov",
+      "title": "Role of Alpha-to-beta Cell Communication to Adapt Insulin Secretion to Insulin Resistance.",
+      "status": "RECRUITING",
+      "phase": "PHASE1",
+      "date": "2026-12-09",
+      "url": "https://clinicaltrials.gov/study/NCT07224334",
+      "summary": "Glucagon secretion from α-cells has long been viewed as primarily a counterregulatory mechanism that prevents blood sugar from falling to levels that compromise function. Our group, along with other researchers, has begun to identify a much more complex role for α-cells, raising questions about when and how glucagon may influence blood glucose levels. This proposal examines proglucagon peptide secretion from α-cells and its impact on β-cell function and glucose tolerance, through preclinical stu"
+    },
+    {
+      "id": "NCT04822181",
+      "source": "ClinicalTrials.gov",
+      "title": "Research Study on Whether Semaglutide Works in People With Non-alcoholic Steatohepatitis (NASH)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phase": "PHASE3",
+      "date": "2026-12-09",
+      "url": "https://clinicaltrials.gov/study/NCT04822181",
+      "summary": "Semaglutide is a medicine studied in patients with NASH. Semaglutide is a well-known medicine, which is already used by doctors to treat type 2 diabetes in many countries.\n\nParticipants will either get semaglutide or a dummy medicine - which treatment participants get is decided by chance.\n\nParticipants will need to inject themselves with medicine under the skin. Participants will need to do this once a week.\n\nThe study will last for about 5 years. Participants will have up to 21 clinic visits a"
+    },
+    {
+      "id": "NCT07830329",
+      "source": "ClinicalTrials.gov",
+      "title": "Efficacy and Safety of Olatorepatide Versus Placebo in Adults With Moderate to Severe Hidradenitis Suppurativa Living With Overweight or Obesity",
+      "status": "RECRUITING",
+      "phase": "PHASE2",
+      "date": "2026-12-09",
+      "url": "https://clinicaltrials.gov/study/NCT07830329",
+      "summary": "This study will test an experimental Regeneron drug called olatorepatide (\"study drug\") to see if it can help treat Hidradenitis Suppurativa (HS).\n\nIn this study, olatorepatide is being tested in people with HS and living with overweight or obesity to see if it helps improve their HS symptoms and quality of life and helps support weight loss.\n\nThe study is looking at:\n\n* What side effects olatorepatide might cause\n* How well olatorepatide works\n* How much olatorepatide is in the blood at differe"
+    },
+    {
+      "id": "NCT07919405",
+      "source": "ClinicalTrials.gov",
+      "title": "A Research Study to Investigate How Well the Medicine CagriSema Lowers High Blood Pressure in People Living With High Blood Pressure and Obesity",
+      "status": "RECRUITING",
+      "phase": "PHASE3",
+      "date": "2026-12-09",
+      "url": "https://clinicaltrials.gov/study/NCT07919405",
+      "summary": "This study is testing whether CagriSema is safe and works well in adults with high blood pressure and excess body weight. Participants will receive CagriSema, semaglutide, cagrilintide, or placebo, and treatment will be assigned by chance. CagriSema and cagrilintide are investigational medicines, while semaglutide is already available by prescription."
+    },
+    {
+      "id": "NCT07400107",
+      "source": "ClinicalTrials.gov",
+      "title": "AMAZE 8: A Research Study Investigating How Well the Medicine NNC0487-0111 Compared to Semaglutide Helps People With Excess Body Weight and Type 2 Diabetes Lose Weight",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phase": "PHASE3",
+      "date": "2026-12-09",
+      "url": "https://clinicaltrials.gov/study/NCT07400107",
+      "summary": "The purpose of this clinical study is to find out if NNC0487-0111 is safe and effective for treating people who have excess body weight and type 2 diabetes. Participant will receive 2 injections every week: an active medicine and a placebo, both taken as injections under the skin once a week. The placebo is a treatment with no active medicine in it and will be given to all participants. In addition to placebo, participants will receive either of the active medicine NNC0487-0111 (the treatment be"
+    },
+    {
+      "id": "NCT06651177",
+      "source": "ClinicalTrials.gov",
+      "title": "Evaluation of Tirzepatide as an Adjunct to Buprenorphine for the Treatment of Opioid Use Disorder",
+      "status": "RECRUITING",
+      "phase": "PHASE2",
+      "date": "2026-12-09",
+      "url": "https://clinicaltrials.gov/study/NCT06651177",
+      "summary": "The primary objective of this research study is to evaluate the effect of tirzepatide, relative to placebo, as an adjunct to BUP on retention, substance use, and sleep outcomes in individuals with OUD."
+    },
+    {
+      "id": "NCT07165028",
+      "source": "ClinicalTrials.gov",
+      "title": "A Master Protocol of Multiple Agents in Adults With Metabolic Dysfunction-Associated Steatotic Liver Disease (SYNERGY-Outcomes)",
+      "status": "RECRUITING",
+      "phase": "PHASE3",
+      "date": "2026-12-09",
+      "url": "https://clinicaltrials.gov/study/NCT07165028",
+      "summary": "The main purpose of the SYNERGY-OUTCOMES study is to find out whether retatrutide and tirzepatide can prevent major adverse liver outcomes (MALO) in people with high-risk metabolic dysfunction-associated steatotic liver disease (MASLD). The study will enroll adults who have MASLD based on non-invasive tests (NITs), which indicate they are more likely to develop MALO. Participants will be randomly assigned within a Master Protocol to receive either retatrutide (N1T-MC-RT01), tirzepatide (N1T-MC-T"
+    },
+    {
+      "id": "NCT07816744",
+      "source": "ClinicalTrials.gov",
+      "title": "Danish Trial of Weight Loss to Reduce Atrial Fibrillation Progression",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "date": "2026-12-09",
+      "url": "https://clinicaltrials.gov/study/NCT07816744",
+      "summary": "Obesity is an important risk factor for the development and progression of atrial fibrillation. Sustainable weight loss likely reduces the burden of atrial fibrillation, which has yet to be proven in adequately sized randomised trials.\n\nIn a national, multicentre randomised trial we will test, whether a sustainable weight loss of more than 10% reduces atrial fibrillation progression and burden in patients with symptomatic paroxysmal or early persistent atrial fibrillation and a body mass index ≥"
+    },
+    {
+      "id": "NCT05556512",
+      "source": "ClinicalTrials.gov",
+      "title": "A Study of Tirzepatide (LY3298176) on the Reduction on Morbidity and Mortality in Adults With Obesity",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phase": "PHASE3",
+      "date": "2026-12-08",
+      "url": "https://clinicaltrials.gov/study/NCT05556512",
+      "summary": "This study will investigate the effect of tirzepatide on the reduction of morbidity and mortality in adults living with obesity and provide additional evidence for the potential clinical benefits of tirzepatide in this population."
+    },
+    {
+      "id": "NCT06069622",
+      "source": "ClinicalTrials.gov",
+      "title": "Role of Caveolin 1 (CAV-1) Deficiency in Response to Glucagon-like Peptide 1 (GLP-1) Receptor Agonist Treatment",
+      "status": "RECRUITING",
+      "phase": "Not specified",
+      "date": "2026-12-08",
+      "url": "https://clinicaltrials.gov/study/NCT06069622",
+      "summary": "Obesity has become an important public health issue that leads to insulin resistance, diabetes, hypertension, dyslipidemia, and cardiovascular diseases. Although weight loss with calorie restriction and increased physical activity improve these complications, many people fail these lifestyle interventions. Therefore, pharmacologic agents have been used for weight management in addition to lifestyle interventions. In the past few years, one of the widely used pharmacologic agents for weight manag"
+    },
+    {
+      "id": "NCT07040592",
+      "source": "ClinicalTrials.gov",
+      "title": "Off-Label Medications for Alcohol Use Disorder Among Patients With HIV: Pilot Study 3 Semaglutide",
+      "status": "RECRUITING",
+      "phase": "PHASE2",
+      "date": "2026-12-08",
+      "url": "https://clinicaltrials.gov/study/NCT07040592",
+      "summary": "This study seeks to determine the feasibility, acceptability, and preliminary efficacy of an intervention consisting of off-label use of a medication with strong efficacy data for alcohol use disorder (AUD) with medical management and a clinical pharmacist-delivered behavioral intervention in reducing alcohol use among individuals with HIV and AUD."
+    },
+    {
+      "id": "NCT07713992",
+      "source": "ClinicalTrials.gov",
+      "title": "Efficacy and Safety of Mazdutide in Patients With Type 2 Diabetes Mellitus and Moderate to Severe Nonalcoholic Fatty Liver Disease Previously Treated With Semaglutide",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "date": "2026-12-08",
+      "url": "https://clinicaltrials.gov/study/NCT07713992",
+      "summary": "This is a multicenter, prospective, randomized controlled investigator-initiated trial (IIT) aimed at evaluating the efficacy and safety of switching to mazdutide therapy in patients with type 2 diabetes mellitus (T2DM) and moderate-to-severe non-alcoholic fatty liver disease (NAFLD) who have achieved glycemic control.\n\nChinese patients with type 2 diabetes mellitus (T2DM) are susceptible to visceral fat accumulation, which increases the risk of cardiometabolic diseases and mortality. Metabolic "
+    },
+    {
+      "id": "NCT07387796",
+      "source": "ClinicalTrials.gov",
+      "title": "Clinical and Neurobehavioral Changes With Weight Loss Drug Discontinuation and Reinitiation",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "date": "2026-12-08",
+      "url": "https://clinicaltrials.gov/study/NCT07387796",
+      "summary": "The goal of this clinical study with research procedures is to learn how stopping and restarting tirzepatide (a medication that helps regulate blood sugar and appetite) affects brain activity, behavior, and health in adults ages 18-70 who are currently taking tirzepatide. Specifically, the study aims to examine how a short pause in tirzepatide affects hunger, mood, sleep, and daily functioning; how stopping and restarting tirzepatide alters brain chemistry and brain responses to food-related ima"
+    },
+    {
+      "id": "NCT07896265",
+      "source": "ClinicalTrials.gov",
+      "title": "Efficacy And Safety of Olatorepatide in Adults With Overweight or Obesity Without Diabetes",
+      "status": "RECRUITING",
+      "phase": "PHASE3",
+      "date": "2026-12-08",
+      "url": "https://clinicaltrials.gov/study/NCT07896265",
+      "summary": "This study will test olatorepatide (study drug) to determine whether it can help treat overweight or obesity.\n\nIn this study we will test how safe and how well olatorepatide works compared to placebo in people who are overweight or obese but do not have diabetes.\n\nThe study is looking at:\n\n* How well the study drug works\n* How the body and blood and urine biomarkers change after taking the study drug, which can help researchers understand why the study drug may work better in some people than in"
+    },
+    {
+      "id": "NCT07611552",
+      "source": "ClinicalTrials.gov",
+      "title": "Effects of Inulin on Cardiometabolic Risk Factors in Individuals Using Glucagon-like Peptide-1 Receptor Agonists (GLP-1 RA ) Medications for Weight Loss",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "date": "2026-12-08",
+      "url": "https://clinicaltrials.gov/study/NCT07611552",
+      "summary": "The goal of this double-blind randomized placebo-controlled supplement study is to investigate if the supplement of inulin (prebiotics, 10 grams per day) has beneficial effects on cardiometabolic risk factors in overweight or obese individuals receiving glucagon-like peptide-1 receptor agonists (GLP-1 RA) medications for weight loss."
     },
     {
       "id": "NCT07191873",
@@ -547,464 +997,14 @@
       "summary": "This will be a randomized, double-blind, parallel, placebo-controlled trial of 60 participants. The primary analysis will be a statistical comparison of the estimates of the mean difference in the 12-month change in intracranial pressure (ICP) between participants assigned to the tirzepatide and Placebo arms in 1:1 randomization using the intention-to-treat (ITT) population. Hypothesis testing will be performed using analysis of covariance (ANCOVA), with the treatment indicator as the independen"
     },
     {
-      "id": "NCT07817875",
+      "id": "NCT07812597",
       "source": "ClinicalTrials.gov",
-      "title": "Efficacy, Safety, and Pharmacokinetics of Tirzepatide (LY3298176) Once Weekly Versus Placebo in Pediatric Participants 6 to Less Than 12 Years of Age Who Have Obesity (ADVANCE-SURMOUNT-KIDS)",
-      "status": "RECRUITING",
-      "phase": "PHASE3",
-      "date": "2026-12-04",
-      "url": "https://clinicaltrials.gov/study/NCT07817875",
-      "summary": "The main purpose of this study, performed under Master Protocol J4M-MC-PWMP (NCT06672549), is to evaluate the efficacy, safety, and pharmacokinetics of tirzepatide as an addition to healthy lifestyle in participants 6 to less than 12 years of age, with obesity. Participation in the study will last about 104 weeks.\n\nParticipants who have completed the primary 104-week PW02 study (including the 4-week safety follow-up period), will have the opportunity to receive an additional 156 weeks of treatme"
-    },
-    {
-      "id": "NCT07890376",
-      "source": "ClinicalTrials.gov",
-      "title": "A Study to Investigate the Effect of LY4086940 Versus Placebo in Participants With Obesity or Overweight and Without Type 2 Diabetes",
+      "title": "A Study Evaluating Safety and Tolerability of Switching From Semaglutide to Zovaglutide in Adults With Obesity (HORIZON-SWITCH-SZ)",
       "status": "RECRUITING",
       "phase": "PHASE2",
-      "date": "2026-12-04",
-      "url": "https://clinicaltrials.gov/study/NCT07890376",
-      "summary": "The purpose of this study, performed under the master protocol W8M-MC- CWMM (NCT06143956), is to evaluate the efficacy and safety of LY4086940 compared with placebo in participants without type 2 diabetes who have obesity or who have overweight with a weight-related health condition.\n\nParticipation in the study will last about 58 weeks."
-    },
-    {
-      "id": "NCT06897475",
-      "source": "ClinicalTrials.gov",
-      "title": "A Study of LY3457263 Compared With Placebo in Participants With Type 2 Diabetes on a Stable Dose of Semaglutide or Tirzepatide",
-      "status": "RECRUITING",
-      "phase": "PHASE2",
-      "date": "2026-12-04",
-      "url": "https://clinicaltrials.gov/study/NCT06897475",
-      "summary": "The purpose of this study is to measure the change in hemoglobin A1c (HbA1c) with LY3457263 compared with placebo in participants with type 2 diabetes who are not at HbA1c goal when treated with a stable dose of semaglutide or tirzepatide. Participation in the study will last about 9 months."
-    },
-    {
-      "id": "NCT07736729",
-      "source": "ClinicalTrials.gov",
-      "title": "Continuous Wearable Biometric Monitoring in Adults Undergoing Obesity Treatment (SMART-BMI)",
-      "status": "RECRUITING",
-      "phase": "NA",
-      "date": "2026-12-04",
-      "url": "https://clinicaltrials.gov/study/NCT07736729",
-      "summary": "The goal of this clinical trial is to learn if a smart ring that tracks health signals can help adults lose weight and improve their health during obesity treatment. The study includes adults who are having weight-loss surgery or starting weight-loss medication.\n\nThe Oura Ring tracks signals like sleep, heart rate, and activity. In this study, the care team can see this information and use it to guide each person's care.\n\nThe main questions it aims to answer are:\n\nDo people lose more weight when"
-    },
-    {
-      "id": "NCT06965413",
-      "source": "ClinicalTrials.gov",
-      "title": "A Study to Assess Efficacy, Safety, Tolerability, Pharmacokinetics (PK) and Pharmacodynamics (PD) of RO7204239 in Combination With Tirzepatide in Participants With Obesity or Overweight With At Least One Weight-related Comorbidity",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phase": "PHASE2",
-      "date": "2026-12-04",
-      "url": "https://clinicaltrials.gov/study/NCT06965413",
-      "summary": "The main aim of the study is to assess the effect of RO7204239 in combination with tirzepatide, compared to placebo in combination with tirzepatide, on body weight loss after 48 weeks of treatment in adults with obesity or overweight with at least one weight-related comorbidity, but without diabetes mellitus (DM). The study comprises of a 4-week screening period; a 48-week core treatment period, where all participants will receive tirzepatide as background treatment and will be randomized to one"
-    },
-    {
-      "id": "NCT06937086",
-      "source": "ClinicalTrials.gov",
-      "title": "Mirikizumab Administered at the Same Time as Tirzepatide in Adult Participants With Moderately to Severely Active Ulcerative Colitis and Obesity or Overweight: Phase 3b Study",
-      "status": "RECRUITING",
-      "phase": "PHASE3",
-      "date": "2026-12-04",
-      "url": "https://clinicaltrials.gov/study/NCT06937086",
-      "summary": "The main purpose of this study is to show whether in these individuals, treatment with both mirikizumab and tirzepatide, compared with treatment with mirikizumab and placebo, leads to decrease or disappearance of UC symptoms, and loss of at least one-tenth of the overall body weight.\n\nParticipation in this study will last up to 61 weeks, including 52 weeks of treatment."
-    },
-    {
-      "id": "NCT07889648",
-      "source": "ClinicalTrials.gov",
-      "title": "A Clinical Study to Evaluate the Effects of Enicepatide Versus Tirzepatide in Participants With Type 2 Diabetes and Inadequate Blood Sugar Control on Oral Glucose-Lowering Medications",
-      "status": "RECRUITING",
-      "phase": "PHASE3",
-      "date": "2026-12-04",
-      "url": "https://clinicaltrials.gov/study/NCT07889648",
-      "summary": "The study will evaluate the efficacy and safety of enicepatide, a glucagon-like peptide-1/glucose-dependent insulinotropic polypeptide receptor (GLP-1/GIP) receptor agonist (RA), compared with tirzepatide among participants with type 2 diabetes mellitus (T2DM) and inadequate glycemic control on oral glucose-lowering medications."
-    },
-    {
-      "id": "NCT07169851",
-      "source": "ClinicalTrials.gov",
-      "title": "A Study to Evaluate LY3537021 for the Treatment of Nausea and Vomiting Caused by Chemotherapy in Adults With Cancer",
-      "status": "RECRUITING",
-      "phase": "PHASE2",
-      "date": "2026-12-04",
-      "url": "https://clinicaltrials.gov/study/NCT07169851",
-      "summary": "The purpose of this study is to check how well LY35327021 works and how safe it is for controlling nausea and vomiting caused by chemotherapy. Participants who join this study will be in it until all parts are finished, which could take about 2 months."
-    },
-    {
-      "id": "NCT07497880",
-      "source": "ClinicalTrials.gov",
-      "title": "Efficacy and Safety of Oral Safiglipron in Adult Participants Living With Obesity or Overweight With at Least 1 Weight-Related Comorbidity",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phase": "PHASE2",
-      "date": "2026-12-04",
-      "url": "https://clinicaltrials.gov/study/NCT07497880",
-      "summary": "The primary objective of this study is to determine the efficacy of oral safiglipron (KAI-7535) once daily compared with placebo on percent change in body weight in participants living with obesity or overweight, with at least 1 weight-related comorbidity, without diabetes mellitus. Safety and tolerability and other weight-related outcomes will also be evaluated."
-    },
-    {
-      "id": "NCT06937099",
-      "source": "ClinicalTrials.gov",
-      "title": "Mirikizumab and Tirzepatide Administered in Adult Participants With Moderately to Severely Active Crohn's Disease and Obesity or Overweight",
-      "status": "RECRUITING",
-      "phase": "PHASE3",
-      "date": "2026-12-04",
-      "url": "https://clinicaltrials.gov/study/NCT06937099",
-      "summary": "The main purpose of this study is to evaluate the efficacy and safety of mirikizumab and placebo compared with mirikizumab and concomitantly administered tirzepatide in adult participants with moderately to severely active CD and obesity, or overweight.\n\nThe maximum duration of this study is up to 61 weeks."
-    },
-    {
-      "id": "NCT07700030",
-      "source": "ClinicalTrials.gov",
-      "title": "High-protein plUs reSistance Training in gLucagon-like pEptide 1 Receptor Agonist Users (HUSTLE)",
-      "status": "RECRUITING",
-      "phase": "NA",
-      "date": "2026-12-03",
-      "url": "https://clinicaltrials.gov/study/NCT07700030",
-      "summary": "The primary objective of this study is to examine the effects of a high-protein diet (HP) paired with resistance training (RT) compared with a HP diet alone, on skeletal muscle mass (SMM) volume of the (a) quadriceps and (b) rhomboids, and upper and lower body muscle strength in adults recently prescribed tirzepatide. The secondary objectives of this study are to compare changes in resting energy expenditure (REE), adaptive thermogenesis (AT), and body adiposity (SFV, VAT, and intramuscular FF) "
-    },
-    {
-      "id": "NCT05586802",
-      "source": "ClinicalTrials.gov",
-      "title": "Sex Steroids Balance for Metabolic and Reproductive Health in Klinefelter Syndrome",
-      "status": "RECRUITING",
-      "phase": "PHASE3",
-      "date": "2026-12-03",
-      "url": "https://clinicaltrials.gov/study/NCT05586802",
-      "summary": "The study seeks primarily to determine whether modulation of systemic and testicular sex steroids balance by aromatase inhibitors will positively affect the metabolic health and spermatogenesis of men with Klinefelter syndrome (KFS) as compared to the current state of the art for each issue.\n\nSecondary objectives of this study are (i) to unravel the heterogeneity of the reproductive and metabolic phenotype of men with KFS by performing a multi-omic analysis in a large cohort at baseline; (ii) to"
-    },
-    {
-      "id": "NCT06582875",
-      "source": "ClinicalTrials.gov",
-      "title": "Glucagon-Like Peptide-1 Receptor Agonist in ADPKD",
-      "status": "RECRUITING",
-      "phase": "PHASE2",
-      "date": "2026-12-03",
-      "url": "https://clinicaltrials.gov/study/NCT06582875",
-      "summary": "The proposed clinical trial aims to assess if a year of treatment with a glucagon-like peptide 1 receptor agonist, a medication approved for weight management that also improves the body's response to glucose and insulin, can slow kidney growth in adults with autosomal dominant polycystic kidney disease who are overweight or obese. The study will also evaluate changes in abdominal fat and kidney metabolism using cutting-edge images techniques. Blood and urine samples will provide further insight"
-    },
-    {
-      "id": "NCT07931599",
-      "source": "ClinicalTrials.gov",
-      "title": "A Research Study Investigating How Well Zenagamtide at Lower Dose Levels Lowers Blood Sugar and Body Weight Compared to Semaglutide at Lower Dose Levels in People With Type 2 Diabetes Treated With Metformin, Sodium-Glucose Cotransporter 2 Inhibitors (SGLT2i), or Both",
-      "status": "RECRUITING",
-      "phase": "PHASE3",
-      "date": "2026-12-03",
-      "url": "https://clinicaltrials.gov/study/NCT07931599",
-      "summary": "The study is testing zenagamtide in participants with type 2 diabetes. The purpose of this clinical study is to find out if zenagamtide is safe and effective for treating people who have type 2 diabetes. Participants will either get zenagamtide or semaglutide. Which treatment participants get is decided by chance. Zenagamtide is a new medicine that doctors cannot prescribe yet, but it has been tested in humans before."
-    },
-    {
-      "id": "NCT07972770",
-      "source": "ClinicalTrials.gov",
-      "title": "Lutetium (177Lu) Oxodotreotide With or Without Bevacizumab Versus Bevacizumab in SSTR-Positive Recurrent Refractory Meningioma",
-      "status": "RECRUITING",
-      "phase": "PHASE2, PHASE3",
-      "date": "2026-12-03",
-      "url": "https://clinicaltrials.gov/study/NCT07972770",
-      "summary": "This study compares lutetium (177Lu) oxodotreotide, alone or with bevacizumab, against bevacizumab alone in adults with somatostatin receptor-positive recurrent refractory meningioma. It evaluates whether treatment can keep tumors from worsening for 6 months, as well as safety and quality of life. Phase II randomly assigns participants to three groups. One experimental regimen will be selected from the Phase II results for comparison with bevacizumab in Phase III. Participants and investigators "
-    },
-    {
-      "id": "NCT07668336",
-      "source": "ClinicalTrials.gov",
-      "title": "A Study of Orforglipron (LY3502970) Compared With Dulaglutide in Pediatric Participants With Type 2 Diabetes",
-      "status": "RECRUITING",
-      "phase": "PHASE3",
-      "date": "2026-12-03",
-      "url": "https://clinicaltrials.gov/study/NCT07668336",
-      "summary": "This study looks at how well a medicine called orforglipron works compared to another medicine called dulaglutide in pediatric participants aged 10 to less than 18 years with type 2 diabetes. The study will also check how safe these medicines are and how the body processes them.\n\nParticipation in the study will last about 61 weeks."
-    },
-    {
-      "id": "NCT06058585",
-      "source": "ClinicalTrials.gov",
-      "title": "The Chronic Kidney Disease Adaptive Platform Trial Investigating Various Agents for Therapeutic Effect",
-      "status": "RECRUITING",
-      "phase": "PHASE3",
-      "date": "2026-12-03",
-      "url": "https://clinicaltrials.gov/study/NCT06058585",
-      "summary": "CAPTIVATE is an international, multi-centre, Phase III, adaptive, platform, randomised controlled trial in people with chronic kidney disease (CKD).\n\nCAPTIVATE aims to find the best treatment, or combination of treatments, that slow the progression of CKD so that fewer people develop kidney failure.\n\nCAPTIVATE provides a research platform that allows many treatment-related questions to be answered within a common trial set-up.\n\nCAPTIVATE includes multiple domains examining different therapies fo"
-    },
-    {
-      "id": "NCT07431086",
-      "source": "ClinicalTrials.gov",
-      "title": "Study of Olatorepatide in Adult Participants Living With Overweight or Obesity in the US",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phase": "PHASE2",
-      "date": "2026-12-03",
-      "url": "https://clinicaltrials.gov/study/NCT07431086",
-      "summary": "This study will test olatorepatide (study drug) to determine how safe and effective this drug is and how easily your body can accept this drug without causing side effects, as well as how the drug is processed in the body by participants with overweight or obesity.\n\nThe study will test how safe and effective the study drug works compared to placebo in people who are overweight or obese but do not have diabetes.\n\nThe study is looking at:\n\n* What side effects the study drug might cause\n* How much "
-    },
-    {
-      "id": "NCT07931573",
-      "source": "ClinicalTrials.gov",
-      "title": "AMBITION 3: A Research Study Investigating How Well Zenagamtide at Higher Dose Levels Lowers Blood Sugar and Body Weight Compared to Semaglutide in People With Type 2 Diabetes Treated With Metformin, SGLT2i, or Both",
-      "status": "RECRUITING",
-      "phase": "PHASE3",
-      "date": "2026-12-02",
-      "url": "https://clinicaltrials.gov/study/NCT07931573",
-      "summary": "The purpose of this clinical study is to find out if zenagamtide is safe and effective for treating people who have type 2 diabetes. There are 2 study treatments in this study taken as injections under the skin once a week. Participants will get one of the following: Zenagamtide (the treatment being tested) or Semaglutide (an approved and commonly prescribed treatment used as comparator)."
-    },
-    {
-      "id": "NCT07948928",
-      "source": "ClinicalTrials.gov",
-      "title": "EHR Alerts to Improve GLP-1 Medication and Continuous Glucose Monitor Prescribing in Primary Care",
-      "status": "RECRUITING",
-      "phase": "NA",
-      "date": "2026-12-02",
-      "url": "https://clinicaltrials.gov/study/NCT07948928",
-      "summary": "This randomized quality improvement study will evaluate whether pop-up alerts in the electronic health record (EHR) increase prescribing of glucagon-like peptide-1 receptor agonist (GLP-1 RA) medications and continuous glucose monitors (CGMs) for eligible patients with diabetes. The study will be conducted at nine Montefiore Medical Group primary care sites. Primary care providers will be randomly assigned to either receive the alerts or not receive them. The alerts will remind providers that a "
-    },
-    {
-      "id": "NCT06934642",
-      "source": "ClinicalTrials.gov",
-      "title": "Effect of Tirzepatide on Markers of MASLD in Patients With Obesity",
-      "status": "RECRUITING",
-      "phase": "EARLY_PHASE1",
-      "date": "2026-12-02",
-      "url": "https://clinicaltrials.gov/study/NCT06934642",
-      "summary": "Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD) is the most common cause of chronic liver disease worldwide and predominately affects individuals with overweight and obesity, as well as those with type 2 diabetes and cardiovascular disease. Tirzepatide is a medication used to treat type 2 diabetes and obesity. It has also been shown to help with MASLD. The purpose of this study is to study how tirzepatide affects the liver in patients with MASLD.\n\nParticipants will be asked to:\n"
-    },
-    {
-      "id": "NCT07688187",
-      "source": "ClinicalTrials.gov",
-      "title": "A Study of Theranostic Pair PD-32766D/T in Participants With Carbonic Anhydrase IX Positive Clear Cell Renal Cell Carcinoma",
-      "status": "RECRUITING",
-      "phase": "PHASE1",
-      "date": "2026-12-01",
-      "url": "https://clinicaltrials.gov/study/NCT07688187",
-      "summary": "This is an open-label, multicenter, Phase 1a/1b study evaluating the theranostic pair 64Cu-PD-32766 Injection (PD-32766D) and 225Ac-PD-32766 Injection (PD-32766T) in adult patients with relapsed or refractory Carbonic Anhydrase IX (CA9)-expressing clear cell renal cell carcinoma (ccRCC). The primary objective is to evaluate the safety and tolerability of PD-32766T, and to characterize its pharmacokinetics and preliminary antitumor activity.\n\nParticipants will first undergo imaging with PD-32766D"
-    },
-    {
-      "id": "NCT07165028",
-      "source": "ClinicalTrials.gov",
-      "title": "A Master Protocol of Multiple Agents in Adults With Metabolic Dysfunction-Associated Steatotic Liver Disease (SYNERGY-Outcomes)",
-      "status": "RECRUITING",
-      "phase": "PHASE3",
-      "date": "2026-12-01",
-      "url": "https://clinicaltrials.gov/study/NCT07165028",
-      "summary": "The main purpose of the SYNERGY-OUTCOMES study is to find out whether retatrutide and tirzepatide can prevent major adverse liver outcomes (MALO) in people with high-risk metabolic dysfunction-associated steatotic liver disease (MASLD). The study will enroll adults who have MASLD based on non-invasive tests (NITs), which indicate they are more likely to develop MALO. Participants will be randomly assigned within a Master Protocol to receive either retatrutide (N1T-MC-RT01), tirzepatide (N1T-MC-T"
-    },
-    {
-      "id": "NCT07313384",
-      "source": "ClinicalTrials.gov",
-      "title": "Dietary Insights and Nutrition Experiences in Adults on GLP-1 Therapy - A Study on Diet Quality Changes in Adults on GLP-1 Therapy",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phase": "Not specified",
-      "date": "2026-12-01",
-      "url": "https://clinicaltrials.gov/study/NCT07313384",
-      "summary": "The DINE-GLP1 study aims to understand how people on GLP-1 therapy change their eating habits and what kind of dietary support they need. As more people use GLP-1 medications, there's not much guidance on what they should eat, mostly just focusing on managing symptoms and cutting calories. Since these medications reduce food intake, it's important to ensure the diet is nutritious even with fewer calories to help with long-term weight control and health. Most research has looked at how the body r"
-    },
-    {
-      "id": "NCT07457437",
-      "source": "ClinicalTrials.gov",
-      "title": "Function and Lean Mass Preservation With Resistance Exercise During a GLP-1RA Treatment",
-      "status": "RECRUITING",
-      "phase": "NA",
-      "date": "2026-12-01",
-      "url": "https://clinicaltrials.gov/study/NCT07457437",
-      "summary": "This study aims to investigate the effect that a structured, progressive resistance exercise program may have on maintaining the muscle mass and physical function of overweight/ obese females whilst they experience a tirzepatide (GLP-1/GIP receptor agonist) induced weight loss.\n\nOverweight and obese females aged 25-50 will be recruited for the study, they will require a BMI of \\>30 or \\>27 with one obesity related comorbidity (excluding diabetes). They will be screened, prescribed tirzepatide an"
-    },
-    {
-      "id": "NCT07065383",
-      "source": "ClinicalTrials.gov",
-      "title": "Rebalancing the Fat Content of the Heart and Muscles",
-      "status": "RECRUITING",
-      "phase": "NA",
-      "date": "2026-11-30",
-      "url": "https://clinicaltrials.gov/study/NCT07065383",
-      "summary": "Traditional diabetes therapies focus on improving blood sugar control. However, many studies show that this may not be enough. New treatments focusing on weight loss have heralded better results. One of these treatments is Semaglutide and the investigators wish to examine its effects further in this study. The investigators propose to investigate what happens to the fat inside the heart and the leg muscles."
-    },
-    {
-      "id": "NCT07908316",
-      "source": "ClinicalTrials.gov",
-      "title": "Comparing the Extent to Which Maridebart Cafraglutide is Made Available in the Body of Participants Living With Overweight or Obesity After Switching From Glucagon-like Peptide-1 Receptor Agonists (GLP-1RA)",
-      "status": "RECRUITING",
-      "phase": "PHASE1",
-      "date": "2026-11-30",
-      "url": "https://clinicaltrials.gov/study/NCT07908316",
-      "summary": "The primary purpose of the study is to assess the pharmacokinetics of maridebart cafraglutode after switching from weekly GLP-1RA in participants living with overweight or obesity."
-    },
-    {
-      "id": "NCT01803451",
-      "source": "ClinicalTrials.gov",
-      "title": "Glucagon-like Peptide 1, Glucose Metabolism and Gastric Bypass",
-      "status": "RECRUITING",
-      "phase": "EARLY_PHASE1",
-      "date": "2026-11-30",
-      "url": "https://clinicaltrials.gov/study/NCT01803451",
-      "summary": "The overall goal of this project is to understand the mechanisms by which gastric bypass surgery improves glucose metabolism.\n\nThe central hypothesis guiding this project is that the reconfiguration of intestinal transit with the Roux-en-Y will increase the release of insulinotropic GI hormones, termed incretins that improve insulin secretion and glucose metabolism. The study is divided into three specific aims.\n\n1. To determine the role of incretin hormones on insulin secretion in patients with"
-    },
-    {
-      "id": "NCT07387796",
-      "source": "ClinicalTrials.gov",
-      "title": "Clinical and Neurobehavioral Changes With Weight Loss Drug Discontinuation and Reinitiation",
-      "status": "RECRUITING",
-      "phase": "NA",
-      "date": "2026-11-30",
-      "url": "https://clinicaltrials.gov/study/NCT07387796",
-      "summary": "The goal of this clinical study with research procedures is to learn how stopping and restarting tirzepatide (a medication that helps regulate blood sugar and appetite) affects brain activity, behavior, and health in adults ages 18-70 who are currently taking tirzepatide. Specifically, the study aims to examine how a short pause in tirzepatide affects hunger, mood, sleep, and daily functioning; how stopping and restarting tirzepatide alters brain chemistry and brain responses to food-related ima"
-    },
-    {
-      "id": "NCT06510868",
-      "source": "ClinicalTrials.gov",
-      "title": "Evaluating Myelodysplastic Syndrome Risks in NET Patients Planned for Peptide Radionuclide Therapy",
-      "status": "RECRUITING",
-      "phase": "Not specified",
-      "date": "2026-11-30",
-      "url": "https://clinicaltrials.gov/study/NCT06510868",
-      "summary": "This is a prospective observational study which aims to identify individuals predisposed to developing myelodysplastic syndrome (MDS) and acute myeloid leukemia (AML) could improve patient outcomes in different ways. First, it will enable improved patient selection for PRRT where alternative treatment options are available. Second, understanding the final pathway and how it is modulated by PRRT could allow the design of strategies to halt this process. Third, while it is unknown whether the deve"
-    },
-    {
-      "id": "NCT07855900",
-      "source": "ClinicalTrials.gov",
-      "title": "SYNCHRONIZE®-START- A Study to Test Whether Survodutide Helps People Living With Overweight or Obesity Who do Not Have Diabetes to Lose Weight",
-      "status": "RECRUITING",
-      "phase": "PHASE3",
-      "date": "2026-11-27",
-      "url": "https://clinicaltrials.gov/study/NCT07855900",
-      "summary": "This study is open to adults with overweight or obesity. People can join the study if they have a body mass index (BMI) of 30 kg/m² or more, or a BMI of 27 kg/m² or more with at least one weight- related health problem. Participants must not have diabetes, and they must have tried to lose weight by dieting at least once in the past without success. The purpose of this study is to find out whether a medicine called survodutide helps people with overweight or obesity lose weight.\n\nThis study has 2"
-    },
-    {
-      "id": "NCT07575399",
-      "source": "ClinicalTrials.gov",
-      "title": "Efficacy, Safety and Tolerability of Switching From Glucagon-like Peptide-1 Receptor Agonists (GLP-1RA) to Maridebart Cafraglutide in Adults With Obesity or Overweight (MARITIME-SWITCH)",
-      "status": "RECRUITING",
-      "phase": "PHASE3",
-      "date": "2026-11-27",
-      "url": "https://clinicaltrials.gov/study/NCT07575399",
-      "summary": "Efficacy, safety and tolerability of switching from GLP-1RA to maridebart cafraglutide in adults with obesity or overweight."
-    },
-    {
-      "id": "NCT07747805",
-      "source": "ClinicalTrials.gov",
-      "title": "GLP-1 Agonists for Lung Function Improvement and Muscle Restoration in COPD",
-      "status": "RECRUITING",
-      "phase": "PHASE2",
-      "date": "2026-11-27",
-      "url": "https://clinicaltrials.gov/study/NCT07747805",
-      "summary": "Chronic obstructive pulmonary disease (COPD) is associated with systemic inflammation, obesity-related metabolic dysfunction, skeletal muscle impairment, and progressive decline in lung function. While obesity has historically been viewed as protective in COPD, emerging evidence suggests that excess adiposity and adipokine dysregulation, particularly elevated leptin levels, contribute to chronic inflammation, impaired muscle function, and worse clinical outcomes. Glucagon-like peptide-1 receptor"
-    },
-    {
-      "id": "NCT05556512",
-      "source": "ClinicalTrials.gov",
-      "title": "A Study of Tirzepatide (LY3298176) on the Reduction on Morbidity and Mortality in Adults With Obesity",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phase": "PHASE3",
-      "date": "2026-11-24",
-      "url": "https://clinicaltrials.gov/study/NCT05556512",
-      "summary": "This study will investigate the effect of tirzepatide on the reduction of morbidity and mortality in adults living with obesity and provide additional evidence for the potential clinical benefits of tirzepatide in this population."
-    },
-    {
-      "id": "NCT07150975",
-      "source": "ClinicalTrials.gov",
-      "title": "Phase III Clinical Study Comparing the Efficacy and Safety of GZR18 Injection and Semaglutide (Wegovy®) in Adult Obese or Overweight Subjects",
-      "status": "RECRUITING",
-      "phase": "PHASE3",
-      "date": "2026-11-24",
-      "url": "https://clinicaltrials.gov/study/NCT07150975",
-      "summary": "This study is a multicenter, randomized, open-label, parallel-group phase III clinical trial comparing the efficacy and safety of GZR18 Injection and semaglutide (Wegovy®) in adult obese or overweight subjects, aiming to evaluate the efficacy and safety of GZR18 Injection in this population."
-    },
-    {
-      "id": "NCT05153772",
-      "source": "ClinicalTrials.gov",
-      "title": "Targeted Alpha-emitter Therapy of Peptide Receptor Radionuclide Therapy (PRRT) Naïve and Previous PRRT Neuroendocrine Tumor Patients",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phase": "PHASE2",
-      "date": "2026-11-24",
-      "url": "https://clinicaltrials.gov/study/NCT05153772",
-      "summary": "Multicenter Phase 2 study of 212Pb-DOTAMTATE enrolling adult subjects with positive somatostatin positive neuroendocrine tumors with either no prior history of peptide receptor radionuclide therapy (PRRT naive) or prior history of peptide receptor radionuclide therapy (Previous PRRT)"
-    },
-    {
-      "id": "NCT06857942",
-      "source": "ClinicalTrials.gov",
-      "title": "A Study to Investigate the Effectiveness of Tirzepatide (LY3298176) Following Initiation of Ixekizumab (LY2439821) in Participants With Moderate-to-Severe Plaque PsO and Obesity or Overweight in Clinical Practice (TOGETHER AMPLIFY-PsO)",
-      "status": "RECRUITING",
-      "phase": "PHASE4",
-      "date": "2026-11-24",
-      "url": "https://clinicaltrials.gov/study/NCT06857942",
-      "summary": "The main purpose of this study is to assess the effectiveness of adding tirzepatide to ixekizumab therapy in standard clinical practice in participants with moderate-to-severe plaque PsO and obesity or overweight with at least 1 weight-related comorbidity.\n\nThe study will last up to 12 months."
-    },
-    {
-      "id": "NCT03884075",
-      "source": "ClinicalTrials.gov",
-      "title": "Non-Alcoholic Fatty Liver Disease, the HEpatic Response to Oral Glucose, and the Effect of Semaglutide (NAFLD HEROES)",
-      "status": "RECRUITING",
-      "phase": "PHASE2",
-      "date": "2026-11-24",
-      "url": "https://clinicaltrials.gov/study/NCT03884075",
-      "summary": "Background:\n\nIn non-alcoholic fatty liver disease (NAFLD), fat accumulates in the liver and can cause damage. Researchers want to learn what causes the damage NAFLD, and to see if a medication can help.\n\nObjective:\n\nTo find out how the liver in people with NAFLD responds to feeding, and how this relates to their response to the drug semaglutide.\n\nEligibility:\n\nPeople with NAFLD and healthy volunteers ages 18 and older\n\nDesign:\n\nParticipants will be screened with:\n\nMedical history\n\nPhysical exam\n"
-    },
-    {
-      "id": "NCT07284979",
-      "source": "ClinicalTrials.gov",
-      "title": "Efficacy and Safety of Ribupatide Administered Once Weekly Compared With Semaglutide and Placebo in Participants Living With Obesity Who Do Not Have Diabetes",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phase": "PHASE3",
-      "date": "2026-11-24",
-      "url": "https://clinicaltrials.gov/study/NCT07284979",
-      "summary": "The primary objective of this study is to demonstrate that ribupatide (KAI-9531) subcutaneous (SC) injection once weekly is superior to semaglutide SC once weekly and to placebo SC once weekly on percent change in body weight."
-    },
-    {
-      "id": "NCT04086485",
-      "source": "ClinicalTrials.gov",
-      "title": "Lu-177-DOTATATE (Lutathera) in Combination With Olaparib in Inoperable Gastroenteropancreatico Neuroendocrine Tumors (GEP-NET)",
-      "status": "RECRUITING",
-      "phase": "PHASE1, PHASE2",
-      "date": "2026-11-24",
-      "url": "https://clinicaltrials.gov/study/NCT04086485",
-      "summary": "Background:\n\nA neuroendocrine tumor is a rare type of tumor. It comes from body cells called neuroendocrine cells. Sometimes, these tumors develop in the gastrointestinal tract and pancreas. Researchers want to find out if a combination of drugs can shrink these tumors.\n\nObjective:\n\nTo learn if people with certain neuroendocrine tumors can take a combination of 2 drugs, Lutathera and Olaparib, without having severe side effects, and if this treatment makes the tumors shrink.\n\nEligibility:\n\nAdult"
-    },
-    {
-      "id": "NCT06075667",
-      "source": "ClinicalTrials.gov",
-      "title": "A Study of Tirzepatide (LY3298176) Once Weekly in Adolescent Participants Who Have Obesity or Overweight With Weight-Related Comorbidities",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phase": "PHASE3",
-      "date": "2026-11-23",
-      "url": "https://clinicaltrials.gov/study/NCT06075667",
-      "summary": "The main purpose of this study is to evaluate the safety and efficacy of tirzepatide in adolescents that have obesity or overweight with at least one weight-related comorbidity. The study will last approximately 90 weeks and may include up to 25 visits.\n\nParticipants who have completed the primary 72-week GPHP study and have been off treatment for no more than 12 weeks (including the 4-week safety follow-up period), will have the opportunity to receive an additional 156 weeks of treatment with t"
-    },
-    {
-      "id": "NCT06439277",
-      "source": "ClinicalTrials.gov",
-      "title": "A Study of Tirzepatide in Adolescents With Obesity and Weight-Related Comorbidities (SURMOUNT-ADOLESCENTS-2)",
-      "status": "RECRUITING",
-      "phase": "PHASE3",
-      "date": "2026-11-23",
-      "url": "https://clinicaltrials.gov/study/NCT06439277",
-      "summary": "The goal of the study is to assess how tirzepatide impacts bodyweight and cardiovascular risk factors when used in conjunction with healthy nutrition and physical activity in adolescents with obesity and multiple weight related comorbidities. The study will last approximately 76 weeks and may include up to 23 visits.\n\nParticipants who have completed the primary 72-week GPIX study and have been off treatment for no more than 12 weeks (including the 4-week safety follow-up period), will have the o"
-    },
-    {
-      "id": "NCT07954544",
-      "source": "ClinicalTrials.gov",
-      "title": "Metabolic Risk Factors and Impact of GLP-1 on Perioperative Outcomes After Major Hepatectomy",
-      "status": "RECRUITING",
-      "phase": "Not specified",
-      "date": "2026-11-23",
-      "url": "https://clinicaltrials.gov/study/NCT07954544",
-      "summary": "The goal of this retrospective observational cohort study is to learn how metabolic health factors and the use of GLP-1-related medications affect recovery and complications after major liver surgery in adults undergoing removal of three or more liver segments (major hepatectomy). The study aims to improve understanding of which patients are at higher risk of complications and how care before and after surgery can be optimized.\n\nThe main questions it aims to answer are:\n\nIs the use of GLP-1 medi"
-    },
-    {
-      "id": "NCT06383390",
-      "source": "ClinicalTrials.gov",
-      "title": "The Effect of Retatrutide Once Weekly on Cardiovascular Outcomes and Kidney Outcomes in Adults Living With Obesity (TRIUMPH-Outcomes)",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phase": "PHASE3",
-      "date": "2026-11-23",
-      "url": "https://clinicaltrials.gov/study/NCT06383390",
-      "summary": "The main purpose of this study is to determine if retatrutide can significantly lower the incidence of serious heart-related complications or prevent the worsening of kidney function. The trial will enroll adults with body mass index 27 kg/m\\^2 or higher and Atherosclerotic Cardiovascular Disease and/or chronic kidney disease. The study will last for about 5 years. Participants will have up to 27 clinic visits with the study doctor."
-    },
-    {
-      "id": "NCT07881783",
-      "source": "ClinicalTrials.gov",
-      "title": "A Real-world Study of Treatment Retention and Adherence to Secukinumab in Patients With Plaque Psoriasis (PsO) With or Without Glucagon-like Peptide-1 Receptor Agonist (GLP-1 RA) Co-therapy",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phase": "Not specified",
-      "date": "2026-11-20",
-      "url": "https://clinicaltrials.gov/study/NCT07881783",
-      "summary": "The main aim of this study is to assess whether secukinumab treatment retention over 12 months in adult patients with moderate-to-severe plaque PsO receiving secukinumab in combination with a GLP-1 RA is non-inferior to that in patients receiving secukinumab monotherapy. The study will also evaluate adherence, long-term treatment retention, and healthcare resource utilization."
-    },
-    {
-      "id": "NCT07951658",
-      "source": "ClinicalTrials.gov",
-      "title": "Study to Evaluate the Dose-Dependent Effect of Tirzepatide on Gastric Emptying in Adult Patients With Type 1 Diabetes",
-      "status": "RECRUITING",
-      "phase": "PHASE1",
-      "date": "2026-11-20",
-      "url": "https://clinicaltrials.gov/study/NCT07951658",
-      "summary": "FAITH-T1D/1, exploratory, Phase I, open-label, non-randomized, single-arm, multicenter clinical trial designed to evaluate the dose-dependent effects of tirzepatide on gastric emptying in adults with type 1 diabetes (T1D) and overweight or obesity.\n\nThe study will investigate tirzepatide administered once weekly as an adjunct to participants' usual insulin therapy delivered through automated insulin delivery (AID) systems. Tirzepatide will be administered subcutaneously, with gradual dose escala"
+      "date": "2026-12-07",
+      "url": "https://clinicaltrials.gov/study/NCT07812597",
+      "summary": "The main purpose of this study is to evaluate the safety and tolerability of continuing treatment with zovaglutide injection following titration to 2.4 mg semaglutide injection in adult participants with obesity."
     }
   ],
   "archive": [
